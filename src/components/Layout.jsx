@@ -25,8 +25,11 @@ export default function Layout() {
       <header className="header">
         <div className="container header-inner">
           <Link to="/" className="brand">
-            <span className="brand-name">AZILE MHLOPHE'S</span>
-            <span className="brand-sub">School of Legal Mastery</span>
+            <img className="brand-logo" src="/brand-logo.png" alt="" />
+            <span className="brand-copy">
+              <span className="brand-name">AZILE MHLOPHE'S</span>
+              <span className="brand-sub">School of Legal Mastery</span>
+            </span>
           </Link>
           <button className="menu-btn" aria-label="Toggle menu" onClick={() => setOpen(!open)}>
             {open ? '✕' : '☰'}
@@ -47,8 +50,13 @@ export default function Layout() {
       <footer className="footer">
         <div className="container footer-grid">
           <div>
-            <div className="brand-name">AZILE MHLOPHE</div>
-            <div className="brand-sub">School of Legal Mastery</div>
+            <Link to="/" className="footer-brand" aria-label="Azile Mhlophe's School of Legal Mastery - Home">
+              <img src="/brand-logo.png" alt="" />
+              <span className="brand-copy">
+                <span className="brand-name">AZILE MHLOPHE</span>
+                <span className="brand-sub">School of Legal Mastery</span>
+              </span>
+            </Link>
             <p className="tagline">UNDERSTAND • APPLY • MASTER</p>
           </div>
           <div>
