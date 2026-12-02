@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import PageHeader from '../components/PageHeader.jsx'
-import { tutorialOptions } from '../siteData.js'
+import { pricingOptions, tutorialOptions } from '../siteData.js'
 
-const packageOptions = tutorialOptions.map((option) => option.name)
+const packageOptions = [...tutorialOptions, ...pricingOptions].map((option) => option.name)
 
 const encode = (data) => new URLSearchParams(data).toString()
 

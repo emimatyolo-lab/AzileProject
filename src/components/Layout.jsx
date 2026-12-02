@@ -7,7 +7,7 @@ const links = [
   { to: '/about', label: 'About Us' },
   { to: '/services', label: 'Our Services' },
   { to: '/modules', label: 'Modules' },
-  { to: '/pricing', label: 'Tutorial Enquiries' },
+  { to: '/pricing', label: 'Pricing' },
   { to: '/contact', label: 'Contact Us' },
 ]
 

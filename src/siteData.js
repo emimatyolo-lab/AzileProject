@@ -44,6 +44,13 @@ export const tutorialOptions = [
   { name: 'Postgraduate and Research Support', description: 'Selected coursework and research guidance for postgraduate law students.' },
 ]
 
+export const pricingOptions = [
+  { name: 'Assignment Guidance', price: 'R300 – R400', unit: 'per assignment', description: 'Guidance is provided for each assignment, subject to the scope of the assignment.' },
+  { name: 'Tutoring', price: 'R150', unit: 'per hour', description: 'Personalised academic support for your module and study needs.' },
+  { name: 'Monthly Tutoring Subscription', price: 'From R550', unit: 'per month', description: 'Flexible monthly tutorial support. Prices are negotiable where affordability is a concern.' },
+  { name: 'Postgraduate Research Guidance', price: 'From R1 200', unit: 'depending on scope', description: 'Flexible support for postgraduate research projects and academic development.' },
+]
+
 export const values = [
   { title: 'Simplified Understanding', text: 'Clear, structured explanations make complex legal principles manageable.' },
   { title: 'Practical Application', text: 'We help students identify issues and apply legal principles to factual scenarios.' },
