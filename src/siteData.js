@@ -56,3 +56,22 @@ export const values = [
   { title: 'Practical Application', text: 'We help students identify issues and apply legal principles to factual scenarios.' },
   { title: 'Academic Integrity', text: 'We encourage independent learning, responsible research and ownership of academic development.' },
 ]
+
+export const testimonials = [
+  {
+    image: '/testimonials/testimonial-1.jpg',
+    quote: 'Passed with a distinction and grateful for the support throughout.',
+  },
+  {
+    image: '/testimonials/testimonial-2.jpg',
+    quote: 'Support that brings clarity, confidence and relief during demanding modules.',
+  },
+  {
+    image: '/testimonials/testimonial-3.jpg',
+    quote: 'A successful examination result shared by a proud student.',
+  },
+  {
+    image: '/testimonials/testimonial-4.jpg',
+    quote: 'Looking forward to another year of teamwork and outstanding results.',
+  },
+]

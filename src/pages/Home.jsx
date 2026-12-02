@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { services } from '../siteData.js'
+import { services, testimonials } from '../siteData.js'
 
 export default function Home() {
   return (
@@ -56,6 +56,27 @@ export default function Home() {
           </div>
           <div className="center mt">
             <Link to="/services" className="btn btn-navy">View all services</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="testimonial-section" aria-labelledby="testimonials-heading">
+        <div className="container">
+          <h2 id="testimonials-heading" className="center">Student Success Stories</h2>
+          <div className="gold-rule center" />
+        </div>
+        <div className="testimonial-viewport">
+          <div className="testimonial-track">
+            {[0, 1].map((copy) => (
+              <div className="testimonial-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
+                {testimonials.map((testimonial, index) => (
+                  <figure className="testimonial-card" key={`${copy}-${index}`}>
+                    <img src={testimonial.image} alt={copy === 0 ? `Student testimonial ${index + 1}` : ''} loading="lazy" />
+                    {copy === 0 && <figcaption>{testimonial.quote}</figcaption>}
+                  </figure>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
       </section>
