@@ -5,7 +5,7 @@ import { services } from '../siteData.js'
 export default function Services() {
   return (
     <>
-      <PageHeader title="Our Services" subtitle="Tutorial packages and academic support designed for law students." />
+      <PageHeader title="Our Services" subtitle="Structured, practical academic support for undergraduate and postgraduate law students." />
       <section className="section">
         <div className="container grid-3">
           {services.map((s) => (

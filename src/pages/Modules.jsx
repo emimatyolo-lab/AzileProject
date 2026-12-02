@@ -5,7 +5,7 @@ import { modules } from '../siteData.js'
 export default function Modules() {
   return (
     <>
-      <PageHeader title="Modules" subtitle="Areas of law we cover. Don't see your module? Send us an enquiry." />
+      <PageHeader title="Modules and Areas of Law" subtitle="Tutorial availability varies by module, academic level and programme offered." />
       <section className="section">
         <div className="container grid-3">
           {modules.map((m) => (

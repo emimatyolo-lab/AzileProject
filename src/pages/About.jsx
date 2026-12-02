@@ -1,14 +1,13 @@
 import PageHeader from '../components/PageHeader.jsx'
-import { founder } from '../siteData.js'
+import { founder, values } from '../siteData.js'
 
 export default function About() {
   return (
     <>
-      <PageHeader title="About Us" subtitle="Meet the founder and the vision behind the school." />
+      <PageHeader title="About Us" subtitle="Who we are, what we believe and where we are going." />
       <section className="section">
         <div className="container about-grid">
           <div className="founder-photo" aria-hidden="true">
-            {/* TODO: replace with <img src="/founder.jpg" alt="Azile Mhlophe" /> once you have a photo in /public */}
             <span>AM</span>
           </div>
           <div>
@@ -27,12 +26,12 @@ export default function About() {
       </section>
       <section className="section">
         <div className="container">
-          <h2 className="center">Our Values</h2>
+          <h2 className="center">Our Teaching Approach</h2>
           <div className="gold-rule center" />
           <div className="grid-3">
-            <div className="card"><h3>Learn</h3><p>Clear, structured teaching that makes complex legal principles accessible.</p></div>
-            <div className="card"><h3>Understand</h3><p>We focus on genuine understanding, not memorisation, so you can apply the law.</p></div>
-            <div className="card"><h3>Excel</h3><p>Exam technique, practice and support that turn understanding into results.</p></div>
+            {values.map((value) => (
+              <div className="card" key={value.title}><h3>{value.title}</h3><p>{value.text}</p></div>
+            ))}
           </div>
         </div>
       </section>

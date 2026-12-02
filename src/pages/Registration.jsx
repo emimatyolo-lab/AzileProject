@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import PageHeader from '../components/PageHeader.jsx'
-import { monthlyPackages, individualPackages } from '../siteData.js'
+import { tutorialOptions } from '../siteData.js'
 
-const packageOptions = [...monthlyPackages, ...individualPackages].map((p) => p.name)
+const packageOptions = tutorialOptions.map((option) => option.name)
 
 const encode = (data) => new URLSearchParams(data).toString()
 
@@ -36,7 +36,7 @@ export default function Registration() {
   if (status === 'success') {
     return (
       <>
-        <PageHeader title="Student Registration" />
+        <PageHeader title="Student Enquiry" />
         <section className="section">
           <div className="container narrow center card">
             <h2>Thank you, {form.fullName.split(' ')[0]}!</h2>
@@ -49,7 +49,7 @@ export default function Registration() {
 
   return (
     <>
-      <PageHeader title="Student Registration" subtitle="Enrol or send us an enquiry. We will get back to you within 24 hours." />
+      <PageHeader title="Student Enrolment" subtitle="Enquire about a tutorial programme and tell us how we can support your studies." />
       <section className="section">
         <div className="container narrow">
           <form className="form card" name="registration" method="POST" onSubmit={submit}>
@@ -59,11 +59,11 @@ export default function Registration() {
             <div className="field-row">
               <label>I would like to
                 <select name="enquiryType" value={form.enquiryType} onChange={update}>
-                  <option>Registration</option>
+                  <option>Enrolment enquiry</option>
                   <option>General enquiry</option>
                 </select>
               </label>
-              <label>Package
+              <label>Tutorial programme
                 <select name="package" value={form.package} onChange={update}>
                   <option value="">Not sure yet</option>
                   {packageOptions.map((p) => <option key={p}>{p}</option>)}

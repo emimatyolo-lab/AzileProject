@@ -7,7 +7,7 @@ const links = [
   { to: '/about', label: 'About Us' },
   { to: '/services', label: 'Our Services' },
   { to: '/modules', label: 'Modules' },
-  { to: '/pricing', label: 'Pricing' },
+  { to: '/pricing', label: 'Tutorial Enquiries' },
   { to: '/contact', label: 'Contact Us' },
 ]
 
@@ -35,7 +35,7 @@ export default function Layout() {
             {links.map((l) => (
               <NavLink key={l.to} to={l.to} end={l.to === '/'}>{l.label}</NavLink>
             ))}
-            <NavLink to="/register" className="btn btn-gold btn-sm">Register</NavLink>
+            <NavLink to="/register" className="btn btn-gold btn-sm">Enrol</NavLink>
           </nav>
         </div>
       </header>
@@ -49,12 +49,11 @@ export default function Layout() {
           <div>
             <div className="brand-name">AZILE MHLOPHE</div>
             <div className="brand-sub">School of Legal Mastery</div>
-            <p className="tagline">LEARN • UNDERSTAND • EXCEL</p>
+            <p className="tagline">UNDERSTAND • APPLY • MASTER</p>
           </div>
           <div>
             <h4>Pages</h4>
             {links.map((l) => <Link key={l.to} to={l.to}>{l.label}</Link>)}
-            <Link to="/register">Student Registration</Link>
           </div>
           <div>
             <h4>Get in touch</h4>
