@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { NavLink, Link, Outlet, useLocation } from 'react-router-dom'
 import { contact, whatsappLink } from '../siteData.js'
+import Seo from './Seo.jsx'
 
 const links = [
   { to: '/', label: 'Home' },
@@ -22,6 +23,7 @@ export default function Layout() {
 
   return (
     <>
+      <Seo />
       <header className="header">
         <div className="container header-inner">
           <Link to="/" className="brand">

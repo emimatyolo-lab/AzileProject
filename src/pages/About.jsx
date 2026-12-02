@@ -8,7 +8,14 @@ export default function About() {
       <section className="section">
         <div className="container about-grid">
           <div className="founder-photo">
-            <img src="/founder-portrait.jpg" alt="Azile Mhlophe, founder of the School of Legal Mastery" />
+            <img
+              src="/founder-portrait.jpg"
+              alt="Azile Mhlophe, founder of the School of Legal Mastery"
+              width="768"
+              height="960"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
           <div>
             <h2>{founder.name}</h2>
