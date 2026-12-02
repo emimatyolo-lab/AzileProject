@@ -7,8 +7,8 @@ export default function About() {
       <PageHeader title="About Us" subtitle="Who we are, what we believe and where we are going." />
       <section className="section">
         <div className="container about-grid">
-          <div className="founder-photo" aria-hidden="true">
-            <span>AM</span>
+          <div className="founder-photo">
+            <img src="/founder-portrait.jpg" alt="Azile Mhlophe, founder of the School of Legal Mastery" />
           </div>
           <div>
             <h2>{founder.name}</h2>
