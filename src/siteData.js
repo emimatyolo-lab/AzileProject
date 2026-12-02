@@ -1,5 +1,5 @@
 export const contact = {
-  email: 'info@legalmastery.co.za',
+  email: 'azilemhlomphe@gmail.com',
   whatsappNumber: '27634742759',
   whatsappDisplay: '+27 63 474 2759',
   whatsappMessage: 'Hi, I would like to find out more about the School of Legal Mastery.',
