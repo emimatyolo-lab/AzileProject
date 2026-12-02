@@ -50,10 +50,10 @@ export default function Layout() {
       <footer className="footer">
         <div className="container footer-grid">
           <div>
-            <Link to="/" className="footer-brand" aria-label="Azile Mhlophe's School of Legal Mastery - Home">
+            <Link to="/" className="footer-brand" aria-label="Return to the home page">
               <img src="/brand-logo.png" alt="" />
               <span className="brand-copy">
-                <span className="brand-name">AZILE MHLOPHE</span>
+                <span className="brand-name">AZILE MHLOPHE'S</span>
                 <span className="brand-sub">School of Legal Mastery</span>
               </span>
             </Link>
